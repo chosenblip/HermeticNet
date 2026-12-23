@@ -28,6 +28,9 @@ document.addEventListener("DOMContentLoaded", function() {
             case "exit":
                 response = "Goodbye! Refresh to return.";
                 break;
+                case "josh":
+                response = "That's my name, don't wear it out!";
+                break;
             default:
                 response = "Unknown command. Type 'help' for a list of commands.";
         }
